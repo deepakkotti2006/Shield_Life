@@ -1,0 +1,7 @@
+{
+  "name": "RecoveryPath - Addiction Support & Prevention",
+  "description": "A professional platform offering personalized routines, helpline information, and AI-driven support for drug addiction prevention and recovery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
